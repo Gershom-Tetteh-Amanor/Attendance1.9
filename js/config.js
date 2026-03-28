@@ -8,13 +8,14 @@ const CONFIG = Object.freeze({
 
   /* ── Firebase (replace ALL values) ── */
   FIREBASE: {
-    apiKey:            'YOUR_API_KEY',
-    authDomain:        'YOUR_PROJECT.firebaseapp.com',
-    databaseURL:       'https://YOUR_PROJECT-default-rtdb.firebaseio.com',
-    projectId:         'YOUR_PROJECT',
-    storageBucket:     'YOUR_PROJECT.appspot.com',
-    messagingSenderId: 'YOUR_SENDER_ID',
-    appId:             'YOUR_APP_ID',
+    apiKey: "AIzaSyBNiz1nn8PDXqlJCPZW6sLofH2V4Ooq-U0",
+    authDomain: "digital-attendance-d9df0.firebaseapp.com",
+    databaseURL: "https://digital-attendance-d9df0-default-rtdb.firebaseio.com",
+    projectId: "digital-attendance-d9df0",
+    storageBucket: "digital-attendance-d9df0.firebasestorage.app",
+    messagingSenderId: "503903357856",
+    appId: "1:503903357856:web:a87f12aee7724950b2f2c5",
+    measurementId: "G-E77CEH74LL"
   },
 
   /* ── GitHub Pages site URL (used in TA invite links) ── */
